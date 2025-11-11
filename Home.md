@@ -1,1 +1,3 @@
-Welcome to the waf wiki!
+# WASM/FORTH
+
+- manual: https://github.com/ponyatov/waf/wiki
